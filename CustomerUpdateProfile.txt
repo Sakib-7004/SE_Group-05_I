@@ -1,0 +1,8 @@
+As a/an: Customer
+
+I want to: Update my profile information.
+
+So that: I can keep my information updated.
+
+Acceptance Criteria:
+Updated profile information is saved successfully.
