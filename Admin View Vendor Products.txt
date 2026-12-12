@@ -1,9 +1,0 @@
-As a/an: Admin
-
-I want to: View all products listed by vendors.
-
-So that: I can monitor the platform’s product catalog.
-
-Acceptance Criteria:
-
-All vendor products are displayed correctly.
