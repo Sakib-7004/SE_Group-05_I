@@ -1,0 +1,8 @@
+As a/an: Vendor
+
+I want to: Log in to my account.
+
+So that: I can access my vendor dashboard.
+
+Acceptance Criteria:
+Valid credentials allow vendor login.
