@@ -1,0 +1,8 @@
+As a/an: Vendor
+
+I want to: View my dashboard.
+
+So that: I can monitor my store.
+
+Acceptance Criteria:
+Vendor dashboard displays business information.
