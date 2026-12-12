@@ -1,9 +1,0 @@
-As a/an: Admin
-
-I want to: View sales reports and top-selling products.
-
-So that: I can test the platform’s performance.
-
-Acceptance Criteria:
-
-Sales reports and top-selling product information are displayed correctly.
