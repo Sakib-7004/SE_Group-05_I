@@ -1,9 +1,0 @@
-As a/an: Admin
-
-I want to: Deactivate user accounts.
-
-So that: I can restrict unauthorized or inactive accounts.
-
-Acceptance Criteria:
-
-Selected user account is deactivated successfully.
