@@ -1,0 +1,1 @@
+"Add Admin View Pending Vendor Registration Requests"
