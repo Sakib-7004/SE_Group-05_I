@@ -1,9 +1,0 @@
-As a/an: Admin
-
-I want to: Update order status.
-
-So that: I can maintain accurate order records.
-
-Acceptance Criteria:
-
-Updated order status is saved and displayed correctly.
