@@ -1,0 +1,8 @@
+As a/an: Customer
+
+I want to: Log out from my account.
+
+So that: I can protect my account.
+
+Acceptance Criteria:
+User is logged out successfully.
