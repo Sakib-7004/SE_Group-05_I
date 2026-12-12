@@ -1,0 +1,9 @@
+As a/an: Admin
+
+I want to: Reject vendor registration requests.
+
+So that: I can prevent unauthorized vendors from joining.
+
+Acceptance Criteria:
+
+Vendor registration requests are rejected without failure.

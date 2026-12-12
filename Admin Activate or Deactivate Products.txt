@@ -1,0 +1,9 @@
+As a/an: Admin
+
+I want to: Activate or deactivate listed products.
+
+So that: I can control which products are available on the platform.
+
+Acceptance Criteria:
+
+Selected product is made active or inactive successfully.
