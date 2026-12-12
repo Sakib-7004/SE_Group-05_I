@@ -1,1 +1,1 @@
-"Add Admin Delete User Accounts"
+"Admin Delete User Accounts"
