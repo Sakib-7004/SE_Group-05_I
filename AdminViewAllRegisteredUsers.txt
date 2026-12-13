@@ -1,0 +1,7 @@
+As a/an: Vendor
+
+I want to: view all registered users
+
+So that: I can monitor platform users
+
+Acceptance Criteria: All registered users are displayed in the user management section
