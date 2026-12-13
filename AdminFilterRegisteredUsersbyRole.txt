@@ -1,0 +1,7 @@
+As a/an: Vendor
+
+I want to: filter registered users by their roles
+
+So that: I can manage different types of users
+
+Acceptance Criteria: Users are displayed according to the selected role
