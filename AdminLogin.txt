@@ -1,1 +1,7 @@
-"Admin Login" 
+As a/an: Vendor
+
+I want to: log in to the admin account
+
+So that: I can access the administration panel
+
+Acceptance Criteria: Valid admin credentials allow access to the admin dashboard
