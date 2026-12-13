@@ -1,0 +1,7 @@
+As a/an: Vendor
+
+I want to: view my total sales and revenue statistics
+
+So that: I can monitor my business performance
+
+Acceptance Criteria: Total sales and revenue information are displayed
