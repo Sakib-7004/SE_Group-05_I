@@ -1,0 +1,7 @@
+As a/an: Vendor
+
+I want to: identify my top-selling products
+
+So that: I can understand which products are most popular
+
+Acceptance Criteria: Top-selling products are displayed according to sales data
