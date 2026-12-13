@@ -1,0 +1,7 @@
+As a/an: Vendor
+
+I want to: view customer reviews and ratings on my products
+
+So that: I can understand customer feedback
+
+Acceptance Criteria: Customer reviews and ratings are displayed for my products
