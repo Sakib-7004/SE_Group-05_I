@@ -1,0 +1,7 @@
+As a/an: Vendor
+
+I want to: update my store phone number and address
+
+So that: Customers can contact my store easily
+
+Acceptance Criteria: Updated contact information is displayed in the store profile
