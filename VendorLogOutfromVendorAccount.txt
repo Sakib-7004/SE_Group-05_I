@@ -1,0 +1,7 @@
+As a/an: Vendor
+
+I want to: log out from my vendor account
+
+So that: I can protect my business account
+
+Acceptance Criteria: Vendor session ends and the login page is displayed
