@@ -1,0 +1,7 @@
+As a/an: Vendor
+
+I want to: update an order status to delivered
+
+So that: I can maintain accurate delivery records
+
+Acceptance Criteria: I can maintain accurate delivery records
