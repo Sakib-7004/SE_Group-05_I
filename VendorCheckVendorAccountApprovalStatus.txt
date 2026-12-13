@@ -1,0 +1,7 @@
+As a/an: Vendor
+
+I want to: check my vendor account approval status
+
+So that: I can know whether I am authorized to sell products
+
+Acceptance Criteria: Current vendor approval status is displayed
