@@ -1,0 +1,7 @@
+As a/an: Vendor
+
+I want to: search for registered users
+
+So that: I can quickly find specific user accounts
+
+Acceptance Criteria: Matching user records are displayed according to the search keyword
