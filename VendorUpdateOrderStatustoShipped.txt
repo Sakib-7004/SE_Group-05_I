@@ -1,0 +1,7 @@
+As a/an: Vendor
+
+I want to: update an order status to shipped
+
+So that: I can inform customers that their products have been dispatched
+
+Acceptance Criteria: Order status changes to shipped successfully
