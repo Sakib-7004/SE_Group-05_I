@@ -1,0 +1,7 @@
+As a/an: Vendor
+
+I want to: customize my store name and description
+
+So that: I can present my business information to customers
+
+Acceptance Criteria: Updated store information is saved successfully
