@@ -1,0 +1,7 @@
+As a/an: Vendor
+
+I want to: Valid admin credentials allow access to the admin dashboard
+
+So that: I can monitor the entire marketplace
+
+Acceptance Criteria: Dashboard displays overall platform statistics
