@@ -1,1 +1,9 @@
-"Admin Delete User Accounts"
+As a/an: Admin
+
+I want to: Delete user accounts.
+
+So that: I can remove any unnecessary user accounts.
+
+Acceptance Criteria:
+
+Selected user account is deleted successfully.

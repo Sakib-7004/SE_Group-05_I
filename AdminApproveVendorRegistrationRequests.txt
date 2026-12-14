@@ -1,1 +1,9 @@
-"Add Admin Approve Vendor Registration Requests"
+As a/an: Admin
+
+I want to: Approve vendor registration requests.
+
+So that: I can allow verified vendors to sell products.
+
+Acceptance Criteria:
+
+Vendor registration requests are approved successfully.

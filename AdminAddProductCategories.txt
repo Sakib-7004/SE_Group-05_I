@@ -1,1 +1,9 @@
-"Admin Add Product Categories"
+As a/an: Admin
+
+I want to: Add new product categories.
+
+So that: I can organize products into different categories.
+
+Acceptance Criteria:
+
+Product categories are added successfully.

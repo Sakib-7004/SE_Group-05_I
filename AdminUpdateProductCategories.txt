@@ -1,1 +1,9 @@
-"Admin Update Product Categories"
+As a/an: Admin
+
+I want to: Update existing product categories.
+
+So that: I can keep product categories accurate.
+
+Acceptance Criteria:
+
+Selected product category is updated successfully.

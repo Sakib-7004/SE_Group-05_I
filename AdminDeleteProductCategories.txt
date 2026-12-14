@@ -1,1 +1,9 @@
-"Admin Delete Product Categories"
+As a/an: Admin
+
+I want to: Delete unnecessary product categories.
+
+So that: I can maintain an organized category system.
+
+Acceptance Criteria:
+
+Selected product category is deleted successfully.
