@@ -1,0 +1,8 @@
+As a/an: Vendor
+
+I want to: Delete products.
+
+So that: I can remove unwanted products.
+
+Acceptance Criteria:
+Selected product is deleted successfully.
