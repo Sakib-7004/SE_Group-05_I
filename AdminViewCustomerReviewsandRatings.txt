@@ -1,0 +1,9 @@
+As a/an: Admin
+
+I want to: View customer reviews and ratings.
+
+So that: I can monitor customer feedback.
+
+Acceptance Criteria:
+
+Customer reviews and ratings are displayed correctly.

@@ -1,0 +1,9 @@
+As a/an: Admin
+
+I want to: Manage and moderate customer reviews.
+
+So that: I can maintain the quality of product reviews.
+
+Acceptance Criteria:
+
+Selected review is managed or removed successfully.

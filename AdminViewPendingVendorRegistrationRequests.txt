@@ -1,0 +1,9 @@
+As a/an: Admin
+
+I want to: View pending vendor registration requests.
+
+So that: I can review new vendor applications.
+
+Acceptance Criteria:
+
+Pending vendor registration requests are displayed correctly.

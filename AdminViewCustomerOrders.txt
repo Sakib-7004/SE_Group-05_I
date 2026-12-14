@@ -1,0 +1,9 @@
+As a/an: Admin
+
+I want to: View all customer orders on the platform.
+
+So that: I can understand customer activities and order information.
+
+Acceptance Criteria:
+
+Customer order details are displayed correctly.
