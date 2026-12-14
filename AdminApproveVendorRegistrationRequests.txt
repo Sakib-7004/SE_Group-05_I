@@ -1,1 +1,0 @@
-"Add Admin Approve Vendor Registration Requests"
