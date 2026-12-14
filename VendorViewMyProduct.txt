@@ -1,0 +1,8 @@
+As a/an: Vendor
+
+I want to: View my listed products.
+
+So that: I can manage my products.
+
+Acceptance Criteria:
+All vendor products are displayed.
