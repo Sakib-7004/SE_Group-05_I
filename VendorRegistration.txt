@@ -1,0 +1,8 @@
+As a/an: New Vendor
+
+I want to: Register a vendor account.
+
+So that: I can sell products online.
+
+Acceptance Criteria:
+Vendor registration is completed successfully.

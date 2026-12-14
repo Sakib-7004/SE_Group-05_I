@@ -1,0 +1,8 @@
+As a/an: Vendor
+
+I want to: View customer orders.
+
+So that: I can manage purchase requests.
+
+Acceptance Criteria:
+Vendor-related customer orders are displayed.

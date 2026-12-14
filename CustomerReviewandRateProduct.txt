@@ -1,0 +1,8 @@
+As a/an: Customer
+
+I want to: Review and rate products.
+
+So that: I can share my shopping experience.
+
+Acceptance Criteria:
+Customer can submit a review and rating successfully.

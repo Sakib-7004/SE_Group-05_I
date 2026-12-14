@@ -1,0 +1,8 @@
+As a/an: Vendor
+
+I want to: Manage product stock.
+
+So that: I can track available inventory.
+
+Acceptance Criteria:
+Stock quantity is updated correctly.
