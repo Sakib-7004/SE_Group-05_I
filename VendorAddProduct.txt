@@ -1,0 +1,8 @@
+As a/an: Vendor
+
+I want to: Add new products.
+
+So that: I can sell products online.
+
+Acceptance Criteria:
+New products are saved successfully.
