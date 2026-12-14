@@ -1,0 +1,8 @@
+As a/an: Vendor
+
+I want to: View order details.
+
+So that: I can prepare products for delivery.
+
+Acceptance Criteria:
+Order and customer details are displayed.
