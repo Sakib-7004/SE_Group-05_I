@@ -1,0 +1,8 @@
+As a/an: Vendor
+
+I want to: Update product information.
+
+So that: I can keep product details updated.
+
+Acceptance Criteria:
+Updated product information is saved.
